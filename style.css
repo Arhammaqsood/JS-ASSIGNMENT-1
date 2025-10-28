@@ -1,0 +1,125 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1{
+text-align: center;
+margin: 80px;
+font-style: italic;
+font-weight: 100px;
+border: 2px solid black;
+padding: 30px;
+}
+
+.main{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+
+.Answer-1{
+    
+    padding: 17px;
+    font-weight: bold;
+    border: 3px solid black;
+    background-color:black;
+}
+
+.Answer-1>a{
+    text-decoration: none;
+    color: rgb(243, 243, 240);
+}
+
+
+
+.Answer-2{
+    
+    padding: 17px;
+    font-weight: bold;
+    border: 3px solid black;
+    background-color:black;
+}
+.Answer-2>a{
+    text-decoration: none;
+    color: rgb(243, 243, 240);
+}
+
+
+
+.Answer-3{
+    
+    padding: 17px;
+    font-weight: bold;
+    border: 3px solid black;
+    background-color:black;
+}
+.Answer-3>a{
+    text-decoration: none;
+    color: rgb(243, 243, 240);
+}
+
+
+
+
+.Answer-4{
+    
+    padding: 17px;
+    font-weight: bold;
+    border: 3px solid black;
+    background-color:black;
+}
+
+.Answer-4>a{
+    text-decoration: none;
+    color: rgb(243, 243, 240);
+}
+
+
+
+
+.Answer-5{
+    
+    padding: 17px;
+    font-weight: bold;
+    border: 3px solid black;
+    background-color:black;
+}
+
+.Answer-5>a{
+    text-decoration: none;
+    color: rgb(243, 243, 240);
+}
+
+
+.Answer-6{
+    
+    padding: 17px;
+    font-weight: bold;
+    border: 3px solid black;
+    background-color:black;
+}
+
+.Answer-6>a{
+    text-decoration: none;
+    color: rgb(243, 243, 240);
+}
+
+
+.Answer-7{
+    
+    padding: 17px;
+    font-weight: bold;
+    border: 3px solid black;
+    background-color:black;
+}
+
+.Answer-7>a{
+    text-decoration: none;
+    color: rgb(243, 243, 240);
+}
+body{
+     background-color: gold;    
+}
